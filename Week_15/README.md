@@ -1,4 +1,5 @@
 # UH Maui College Campus Information Kiosk
+**Team Members:** Noah Munz, Lily Gannone, and Coralia Montalvo
 
 ## Project Links- PENDING FINAL REVIEW
 
