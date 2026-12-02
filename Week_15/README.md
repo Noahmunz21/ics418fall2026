@@ -156,9 +156,9 @@ Physical testing exposed header and shortcut wrapping, a stacked carousel, and k
 
 ## Lean Development Methodology
 
-Team C worked in weekly increments with Kanban-based task management. The team prioritized the MVP around finding campus information in a few touches, keeping the main destinations and directory easy to reach before exploring an assistant. Instructor feedback led to simplified navigation, replacement of sketched maps with interactive SVGs, and clearer ownership of imported program content. Physical testing then exposed layout and service issues that shaped the portrait refinements and fallback guidance.
+Team C worked in weekly increments with Lean-Kanban-based task management. The planning phase was intensive in order to reduce possible waste in early development. The MVP was based around creating a basic user interface, offering business program information, building an information directory, and ensuring direct UHCM website access. The team prioritized the MVP around finding campus information in a few touches, keeping the main destinations and directory easy to reach before exploring additional features. Instructor feedback led to simplified navigation, administrator-minded coding, replacement of sketched maps with interactive SVGs, and clearer ownership of imported program content. Physical testing then exposed layout and service issues that shaped the portrait refinements and fallback guidance. Lean methodology enabled fast development and little waste.
 
-Separating survey wording, slides, and program summaries from interaction code reduced routine maintenance work. Keeping the site static and using official sources, local summaries, and QR alternatives let the team adapt to embedding and cross-origin limits without adding an application server. The development log records the iterations and validation still outstanding.
+Separating survey wording, slides, and program summaries from interaction code reduced routine maintenance work. Keeping the site static and using official sources, local summaries, and QR alternatives let the team adapt to embedding and cross-origin limits without adding an application server. The development log records the iterations and validation still outstanding. 
 
 ## Future Development and Recommendations
 
