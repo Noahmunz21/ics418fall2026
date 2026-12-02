@@ -1,9 +1,9 @@
 # UH Maui College Campus Information Kiosk
 
-## Project Links
+## Project Links- PENDING FINAL REVIEW
 
-- **Final Working Prototype:** [Insert final GitHub Pages URL]
-- **Final Lean Kanban Board:** [Insert final Kanban board URL]
+- **Final Working Prototype:** [GitHub Pages URL](https://noahmunz21.github.io/ics418fall2026/Week_15/src/)
+- **Final Lean Kanban Board:** [Kanban board](https://docs.google.com/presentation/d/1-E99ApgEqhfN6uWY5TQcNP4-X5uVmmWv/edit?usp=sharing&ouid=117141992908033113348&rtpof=true&sd=true)
 
 [Using the kiosk](#general-kiosk-use) · [Features](#features-and-functionality) · [Code structure](#technical-overview-and-code-structure) · [Administrator guide](#administrator-guide) · [Supabase](#supabase-implementation-and-survey-response-management) · [Troubleshooting](#troubleshooting) · [Development history](#development-history-and-notes)
 
