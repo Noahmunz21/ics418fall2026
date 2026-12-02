@@ -178,6 +178,10 @@ Team C's ICS 418 System Analysis and Design project for the University of Hawai 
 
 Developed incrementally using Lean methodology for two touchscreen kiosks in the Ka Lama building. This is a working draft, not a completed MVP or verified public deployment. Team members are welcome to review and improve it.
 
+## Week 15 update (Lily, December 1, 2026)
+
+Began updating the final README and finalizing code for the final prototype.
+
 ## Week 14 update (Noah, November 28, 2026)
 
 Prototyped a voice and text assistant, **Ask UHMC**, so visitors can ask a question instead of navigating menus. Built on Lily's November 25 version; no existing features were changed.
