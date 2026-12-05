@@ -1,9 +1,11 @@
 # UH Maui College Campus Information Kiosk
+**Team Members:** Noah Munz, Lily Gannone, and Coralia Montalvo
 
-## Project Links
+## Project Links- PENDING FINAL REVIEW
 
-- **Final Working Prototype:** [Insert final GitHub Pages URL]
-- **Final Lean Kanban Board:** [Insert final Kanban board URL]
+- **Final Working Prototype:** [GitHub Pages URL](https://noahmunz21.github.io/ics418fall2026/Week_15/Week_15_LG_12.05src/)
+- **Final Lean Kanban Board:** [Kanban board](https://docs.google.com/presentation/d/1mLQuEMECQQ-ZkCeYQ3AGp4PKy2UE2g1u/edit)
+- **Initial MVP Planning Document:** [Early MVP Document](https://docs.google.com/document/d/1ybFVW7jvCyGPxrJvOkVX24BKefMn6ipylPByfNNHj_8/edit?tab=t.0)
 
 [Using the kiosk](#general-kiosk-use) · [Features](#features-and-functionality) · [Code structure](#technical-overview-and-code-structure) · [Administrator guide](#administrator-guide) · [Supabase](#supabase-implementation-and-survey-response-management) · [Troubleshooting](#troubleshooting) · [Development history](#development-history-and-notes)
 
