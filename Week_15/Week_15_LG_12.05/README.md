@@ -3,7 +3,7 @@
 
 ## Project Links- PENDING FINAL REVIEW
 
-- **Final Working Prototype:** [GitHub Pages URL](https://noahmunz21.github.io/ics418fall2026/Week_15/Week_15_LG_12.05src/)
+- **Final Working Prototype:** [GitHub Pages URL](https://noahmunz21.github.io/ics418fall2026/Week_15/Week_15_LG_12.05/src/)
 - **Final Lean Kanban Board:** [Kanban board](https://docs.google.com/presentation/d/1mLQuEMECQQ-ZkCeYQ3AGp4PKy2UE2g1u/edit)
 - **Initial MVP Planning Document:** [Early MVP Document](https://docs.google.com/document/d/1ybFVW7jvCyGPxrJvOkVX24BKefMn6ipylPByfNNHj_8/edit?tab=t.0)
 
