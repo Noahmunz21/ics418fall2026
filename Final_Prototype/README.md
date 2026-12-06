@@ -1,7 +1,9 @@
+# We can update this code w/ additional edits. Just created so I could update links in the submission w/ file path. As long as we keep the folder name, we can just clear this one out and re-upload one with any edits! 
+
 # UH Maui College Campus Information Kiosk
 **Team Members:** Noah Munz, Lily Gannone, and Coralia Montalvo
 
-## Project Links- PENDING FINAL REVIEW
+## Project Links
 
 - **Final Working Prototype:** [GitHub Pages URL](https://noahmunz21.github.io/ics418fall2026/Week_15/src/)
 - **Final Lean Kanban Board:** [Kanban board](https://docs.google.com/presentation/d/1mLQuEMECQQ-ZkCeYQ3AGp4PKy2UE2g1u/edit)
