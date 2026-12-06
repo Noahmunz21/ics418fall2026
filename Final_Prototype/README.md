@@ -8,6 +8,7 @@
 - **Final Working Prototype:** [GitHub Pages URL](https://noahmunz21.github.io/ics418fall2026/Final_Prototype/src/)
 - **Final Lean Kanban Board:** [Kanban board](https://docs.google.com/presentation/d/1mLQuEMECQQ-ZkCeYQ3AGp4PKy2UE2g1u/edit)
 - **Initial MVP Planning Document:** [Early MVP Document](https://docs.google.com/document/d/1ybFVW7jvCyGPxrJvOkVX24BKefMn6ipylPByfNNHj_8/edit?tab=t.0)
+- **Initial Wireframes:** [Wireframes](https://docs.google.com/presentation/d/12vrWoqE-BPiUMqw-GjsLuUhqjqrojOtqnCyq5RE5QmA/edit?usp=sharing)
 
 [Using the kiosk](#general-kiosk-use) · [Features](#features-and-functionality) · [Code structure](#technical-overview-and-code-structure) · [Administrator guide](#administrator-guide) · [Supabase](#supabase-implementation-and-survey-response-management) · [Troubleshooting](#troubleshooting) · [Development history](#development-history-and-notes)
 
