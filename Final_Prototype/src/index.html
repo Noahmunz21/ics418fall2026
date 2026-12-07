@@ -18,13 +18,17 @@
   </div>
 
   <!-- Cover the interface during inactivity; one touch returns to Home. -->
-  <div id="idle-screen" class="screen-overlay" hidden role="dialog" aria-modal="true" aria-label="Campus slideshow">
-    <img class="idle-logo" src="assets/Branding_Image_5.png" alt="UHMC">
+  <div id="idle-screen" class="screen-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="idle-heading">
     <div class="slideshow-frame">
       <img id="slideshow-image" alt="">
       <p id="slideshow-error" hidden>Campus photographs are currently unavailable.</p>
     </div>
-    <button id="explore-button" type="button">Touch to Explore</button>
+    <div class="idle-welcome">
+      <img class="screen-logo" src="assets/Branding_Image_5.png" alt="UHMC">
+      <p>University of Hawaiʻi Maui College</p>
+      <h1 id="idle-heading">Welcome to the<br>Campus Information Kiosk</h1>
+      <button id="explore-button" type="button">Touch to Explore</button>
+    </div>
   </div>
 
   <!-- Keep the existing homepage together so it can be hidden from keyboard users while idle. -->

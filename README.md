@@ -2,6 +2,14 @@
 
 > Team project for **ICS 418 – System Analysis and Design** at the University of Hawaiʻi Maui College (UHMC).
 
+## Project Links
+
+- **Final Working Prototype:** [GitHub Pages](https://noahmunz21.github.io/ics418fall2026/Final_Prototype/src/)
+- **Final Prototype Documentation:** [Final_Prototype/README.md](Final_Prototype/README.md) (kiosk guide, features, administrator guide, Supabase, troubleshooting, and development history)
+- **Final Lean Kanban Board:** [Kanban board](https://docs.google.com/presentation/d/1mLQuEMECQQ-ZkCeYQ3AGp4PKy2UE2g1u/edit)
+- **Initial MVP Planning Document:** [Early MVP Document](https://docs.google.com/document/d/1ybFVW7jvCyGPxrJvOkVX24BKefMn6ipylPByfNNHj_8/edit?tab=t.0)
+- **Initial Wireframes:** [Wireframes](https://docs.google.com/presentation/d/12vrWoqE-BPiUMqw-GjsLuUhqjqrojOtqnCyq5RE5QmA/edit?usp=sharing)
+
 ## Overview
 
 The UHMC Business Department is receiving two 43" interactive touchscreen digital signage displays to be installed on the **1st and 2nd floors of Ka Lama**. This project's goal is to **propose and develop a working system** for these displays that serves students, faculty, staff, and visitors in the building.
@@ -49,35 +57,45 @@ See [docs/Lean-Methodology.md](docs/Lean-Methodology.md) for the full methodolog
 
 **Team C**
 
-| Name | Role |
-| --- | --- |
-| Coralia Montalvo | _TBD_ |
-| Lily Gannone | _TBD_ |
-| Noah Munz | _TBD_ |
+- Coralia Montalvo
+- Lily Gannone
+- Noah Munz
 
 ## Tech Stack
 
-_To be determined by the team._ Considerations include kiosk/full-screen browser support, touch-friendly UI, content that non-technical staff can update, and safe handling of open web access on a public display.
+- **Front end:** Plain HTML, CSS, and JavaScript, with no frameworks, build tools, or third-party runtime libraries.
+- **Hosting:** GitHub Pages, as a static website.
+- **Survey storage:** Supabase (hosted database) for Student Surveys and Kiosk Feedback responses.
+- **Content files:** Program summaries, carousel slides, and survey wording live in separate files so non-technical staff can update them.
+- **Assets:** Bundled UHMC Gotham fonts, campus photos, and QR codes, so the kiosk still works when external sites are blocked.
 
 ## Repository Structure
 
-_To be updated as the project develops._
-
 ```
 /
-├── docs/        # Methodology, requirements, diagrams, meeting notes
-│   └── lean-methodology.md
-├── src/         # Application source code
+├── index.html         # Redirects the site link to the final prototype
+├── Final_Prototype/   # Final submitted prototype and full documentation
+│   ├── README.md
+│   └── src/           # Kiosk source code (index.html, scripts, styles, assets)
+├── Week_9 … Week_15/  # Weekly increments, kept as the development history
+├── docs/
+│   └── Lean-Methodology.md
 └── README.md
 ```
 
 ## Getting Started
 
-_Setup and run instructions will be added once the tech stack is selected._
+Open the [live prototype](https://noahmunz21.github.io/ics418fall2026/Final_Prototype/src/), or run it locally:
+
+1. Download or clone the repository, keeping its folder structure intact.
+2. Open `Final_Prototype/src/index.html` in a browser with JavaScript enabled, or run `python -m http.server 8000 --directory Final_Prototype/src` and visit `http://localhost:8000`.
+3. Tap **Touch to Begin** to enter the homepage.
+
+No install or build is required. External websites, calendars, and survey submission require internet access.
 
 ## Project Status
 
-🚧 **Planning** — Lean methodology selected; gathering requirements and building the initial product backlog.
+✅ **Final prototype (Week 15)** — Working prototype published on GitHub Pages and tested on the physical Ka Lama kiosk. Microphone and speaker, embedded pages, QR scanning, and live survey submission still need final verification on the kiosk. See [Final_Prototype/README.md](Final_Prototype/README.md) for details.
 
 ---
 

@@ -258,6 +258,16 @@
      never infer embedding permission from an iframe load event. */
   var UHMC_WEBSITE_CAN_EMBED = true;
 
+  function appendExternalFrame(container, frame) {
+    var notice = document.createElement("p");
+    notice.className = "external-frame-offline";
+    notice.setAttribute("role", "status");
+    notice.textContent = "Internet connection unavailable. Select Show QR Code to open this page on your phone.";
+    frame.classList.add("external-frame");
+    container.appendChild(frame);
+    container.appendChild(notice);
+  }
+
   /* Load when first visited, or replace just the frame when the visitor retries. */
   function loadUhmcWebsite(retry) {
     if (!hasEntered || isIdle) { return; }
@@ -285,7 +295,7 @@
       container.setAttribute("aria-busy", "false");
     });
     frame.src = "https://maui.hawaii.edu/";
-    container.appendChild(frame);
+    appendExternalFrame(container, frame);
   }
 
   /* Events state is separate from the other kiosk features. */
@@ -465,7 +475,7 @@
       frame.setAttribute("sandbox", "allow-scripts allow-same-origin");
       frame.setAttribute("referrerpolicy", "no-referrer");
       frame.src = "https://maui.hawaii.edu/events";
-      content.appendChild(frame);
+      appendExternalFrame(content, frame);
       return;
     }
     status.textContent = "Loading official academic deadlines...";
@@ -589,7 +599,7 @@
       frame.setAttribute("sandbox", "allow-scripts allow-same-origin allow-forms");
       frame.setAttribute("referrerpolicy", "no-referrer");
       frame.src = board.url;
-      document.getElementById("jobs-frame-container").appendChild(frame);
+      appendExternalFrame(document.getElementById("jobs-frame-container"), frame);
     }
     openModal("jobs-dialog");
     document.getElementById("jobs-close").focus();
@@ -1587,10 +1597,18 @@
   function setupConnectivityNotice() {
     var status = document.getElementById("connectivity-status");
     var dismissed = false;
+    var wasOffline = false;
     function updateConnectivityNotice() {
       var offline = navigator.onLine === false;
       if (!offline) { dismissed = false; }
       status.hidden = !offline || dismissed;
+      document.documentElement.classList.toggle("kiosk-offline", offline);
+      if (wasOffline && !offline) {
+        document.querySelectorAll("iframe.external-frame").forEach(function (frame) {
+          frame.src = frame.getAttribute("src");
+        });
+      }
+      wasOffline = offline;
     }
     /* Let visitors hide this outage notice until the connection returns. */
     document.getElementById("connectivity-dismiss").addEventListener("click", function () {

@@ -161,7 +161,7 @@ Physical testing exposed header and shortcut wrapping, a stacked carousel, and k
 
 ## Lean Development Methodology
 
-Team C worked in weekly increments with Lean-Kanban-based task management. The planning phase was intensive in order to reduce possible waste in early development. The MVP was based around creating a basic user interface, offering business program information, building an information directory, and ensuring direct UHCM website access. The team prioritized the MVP around finding campus information in a few touches, keeping the main destinations and directory easy to reach before exploring additional features. Instructor feedback led to simplified navigation, administrator-minded coding, replacement of sketched maps with interactive SVGs, and clearer ownership of imported program content. Physical testing then exposed layout and service issues that shaped the portrait refinements and fallback guidance. Lean methodology enabled fast development and little waste.
+Team C worked in weekly increments with Lean-Kanban-based task management. The planning phase was intensive in order to reduce possible waste in early development. The MVP was based around creating a basic user interface, offering business program information, building an information directory, and ensuring direct UHMC website access. The team prioritized the MVP around finding campus information in a few touches, keeping the main destinations and directory easy to reach before exploring additional features. Instructor feedback led to simplified navigation, administrator-minded coding, replacement of sketched maps with interactive SVGs, and clearer ownership of imported program content. Physical testing then exposed layout and service issues that shaped the portrait refinements and fallback guidance. Lean methodology enabled fast development and little waste.
 
 Separating survey wording, slides, and program summaries from interaction code reduced routine maintenance work. Keeping the site static and using official sources, local summaries, and QR alternatives let the team adapt to embedding and cross-origin limits without adding an application server. The development log records the iterations and validation still outstanding. 
 
@@ -184,6 +184,19 @@ Developed incrementally using Lean methodology for two touchscreen kiosks in the
 ## Week 15 update (Lily, December 1, 2026)
 
 Began updating the final README and finalizing code for the final prototype.
+
+## Week 15 update (Noah, December 6, 2026)
+
+- Moved Lily's December 5 slideshow and offline-message changes into `Final_Prototype/src`, so the final prototype link shows the latest build.
+- Raised the offline connection notice above the **Ask UHMC** button so they no longer overlap in the lower-right corner.
+- Pointed the repository's main site link to `Final_Prototype/src/` and updated the main README (links, team, tech stack, structure, and status).
+- Checked in headless Chrome at 1080 × 1920: entry, Ask UHMC, the offline notice and embed message, and the new slideshow screen. No page errors.
+
+## Week 15 update (Lily, December 5, 2026)
+
+- Restyled the inactivity slideshow to match the welcome screen. The UHMC logo, kiosk title, and **Touch to Explore** button stay visible over rotating campus photos.
+- Added an offline message over the UHMC Website, Campus Events, and Student Jobs embeds. It directs visitors to **Show QR Code** while the kiosk is offline. Open embeds reload once when the browser reports that the connection has returned.
+- Verified the offline and reconnect behavior with simulated browser events. Visual testing on the physical kiosk is pending.
 
 ## Week 14 update (Noah, November 28, 2026)
 

@@ -414,30 +414,62 @@ a:focus {
   flex-shrink: 0;
 }
 
-/* Leave most slideshow space for the photographs. */
-.idle-logo {
-  width: 80px;
-  height: auto;
+/* Keep the welcome message visible as the campus photographs rotate behind it. */
+#idle-screen .idle-welcome {
+  position: relative;
   flex-shrink: 0;
+  padding: 16px 0;
 }
 
-/* Give photographs flexible space and keep instructions visible. */
-.slideshow-frame {
-  display: flex;
-  flex: 0 1 auto;
-  height: 70vh;
-  min-height: 0;
-  width: 100%;
-  align-items: center;
-  justify-content: center;
-  margin: 12px 0;
+#idle-screen .slideshow-frame {
+  position: absolute;
+  inset: 0;
 }
 
-/* Fit each complete photograph without cropping or changing its proportions. */
-#slideshow-image {
+#idle-screen .slideshow-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #005172bf 0%, #005172b8 45%, #003a52e6 100%);
+}
+
+#idle-screen #slideshow-image {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+}
+
+#idle-screen #slideshow-error {
+  position: absolute;
+  z-index: 1;
+  right: 16px;
+  bottom: 8px;
+  left: 16px;
+  margin: 0;
+  font-size: 0.875em;
+}
+
+#idle-screen .screen-logo {
+  border-radius: 28px;
+  box-shadow: 0 16px 40px #00000040;
+}
+
+#idle-screen h1 {
+  margin: 12px 0 36px;
+  font-size: clamp(2rem, 2em, 6rem);
+  letter-spacing: -0.01em;
+}
+
+#idle-screen #explore-button {
+  min-width: min(420px, 80vw);
+  min-height: 84px;
+  border-color: var(--accent-gold);
+  border-radius: 999px;
+  background-color: var(--accent-gold);
+  color: var(--text-color);
+  font-size: 1.15em;
+  box-shadow: 0 10px 30px #00000040;
 }
 
 /* Use large, readable buttons for both touchscreen and keyboard interaction. */
@@ -779,6 +811,25 @@ input:focus, label:focus-within { outline: 3px solid var(--focus-color); outline
 #jobs-frame-container { flex: 1 0 240px; min-height: 240px; }
 #jobs-frame-container:empty { display: none; }
 #jobs-frame { width: 100%; height: 100%; min-height: 240px; border: 1px solid var(--border-color); background: var(--white); }
+
+#jobs-frame-container,
+#events-calendar-content { position: relative; }
+
+.external-frame-offline { display: none; }
+
+.kiosk-offline iframe.external-frame { visibility: hidden; }
+
+.kiosk-offline .external-frame-offline {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-background);
+  text-align: center;
+}
 @media (max-width: 650px) { .job-categories { grid-template-columns: 1fr; } .jobs-toolbar h2 { font-size: 1.15em; } .jobs-toolbar { gap: 8px; } }
 
 /* Instruction topics explain actions before offering optional destination shortcuts. */
@@ -2274,3 +2325,6 @@ button { border-radius: 12px; }
 .assistant-status { min-height: 1.2em; margin: 0; color: var(--uhmc-blue); font-weight: 700; }
 .assistant-status:empty { display: none; }
 .assistant-note { margin: 0; color: var(--muted-text); font-size: 0.7em; line-height: 1.35; }
+
+/* Keep the offline notice above the Ask UHMC button so the two never overlap. */
+#connectivity-status { bottom: 104px; }
